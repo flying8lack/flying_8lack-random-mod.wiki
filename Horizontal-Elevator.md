@@ -1,5 +1,5 @@
-# Horizontal Elevator
 
 The horizontal elevator is a block that allow player transportation to other elevators on the horizontal plane.
+<img width="1920" height="991" alt="h_elevator_over_fall" src="https://github.com/user-attachments/assets/c78e5ae8-8fb1-4b43-bfa4-2882943edeab" />
 
-Pressing <kbd>Shift</kbd> will teleport you on the axis of the player's looking direction.
+Pressing <kbd>Shift</kbd> (crouching) will teleport you on the axis of the player's looking direction. the teleportation can only done on either the X or the Z axis. if there is no elevator within a specific distance (32 by default), it will fail to teleport you.
