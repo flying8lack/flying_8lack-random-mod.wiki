@@ -4,4 +4,4 @@ The horizontal elevator is a block that allow player transportation to other ele
 
 Pressing <kbd>Shift</kbd> (crouching), while on top of the elevator, will teleport you on the axis of the player's looking direction. the teleportation can only done on either the X or the Z axis. if there is no elevator within a specific distance (32 by default), it will fail to teleport you.
 
-Once telephoned for the first time, looking in any direction will telephoto you to the linked elevator, unless the target elevator was removed or changed. There is a 5 seconds cooldown between travels.
+Once traveled for the first time, looking in any direction will teleport  you to the linked elevator if the target elevator was not removed. There is a 5 seconds cooldown between travels.
