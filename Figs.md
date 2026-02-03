@@ -3,7 +3,7 @@ The Fig is a passive entity typically found in plains and forest biomes. Althoug
 
 Figs possess several methods of attack. Their primary melee attack functions like that of many other mobs but inflicts a unique Figification effect on other living entities. In addition to this, Figs have two special types of attacks: a jump attack and a projectile attack. When an enemy is within 5 to 9 blocks, the Fig executes a jump attack to close the distance. For targets further away, it utilizes a homing projectile that follows its target, deals damage, and applies a slowness effect.
 
-#Figification (Status Effect)
+# Figification (Status Effect)
 
 Figification is a debilitating condition that hinders a player’s combat efficiency while creating a hazardous environment. While under this effect, the player's attack speed is reduced by 25%, making it harder to fend off nearby threats.
 
