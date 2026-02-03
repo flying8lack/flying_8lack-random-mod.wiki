@@ -14,4 +14,4 @@ A fig food is an item that is dropped by the Fig monster. It is a key ingredient
 
 
 # Fig Block
-A block that makes the player jump higher by 20%. 
+A block that makes the player jump higher by 80%. 
