@@ -4,9 +4,9 @@ The silly miner block is a pickaxe-powered machine that excavate a nine by nine 
 
 ​**Key Mechanics**:
 
-* **​Excavation**: It digs directly downward, maintaining a consistent 9x9 footprint.
+* **​Excavation**: It digs directly downward, maintaining a consistent 9x9 footprint. 
 
-​* It requires a pickaxe inside its inventory to operate. It will continue digging as long as a tool is present.
+* It requires a pickaxe inside its inventory to operate. It will continue digging as long as a tool is present.
 
 * ​**Output**: All collected resources are automatically moved to an item container (like a chest) placed directly on top of the block.
 
