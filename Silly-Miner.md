@@ -1,0 +1,1 @@
+The silly miner block is a pickaxe-powered machine that excavate a nine by nine area around it. The machine will continue digging under it self as long as there is a pickaxe inside it. All resources produced will be output to any item container on the top of the silly miner. When no container can be found, it will drop the items to the world.
